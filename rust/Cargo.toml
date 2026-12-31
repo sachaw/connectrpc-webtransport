@@ -29,7 +29,7 @@ tracing = "0.1"
 # aws-lc-rs is QUIC's one crypto provider: wtransport's defaults would add ring
 # beside it, and ring has no ML-KEM.
 wtransport = { version = "0.7", default-features = false, features = ["quinn", "aws-lc-rs"] }
-connectrpc = { version = "0.9", default-features = false, optional = true }
+connectrpc = { version = "0.10", default-features = false, optional = true }
 futures-util = { version = "0.3", default-features = false, features = ["std"], optional = true }
 tower = { version = "0.5", features = ["util"], optional = true }
 
